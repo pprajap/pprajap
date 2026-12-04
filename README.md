@@ -1,13 +1,5 @@
 # Pratikkumar Vasudevbhai Prajapati
 
-* Indian citizen \| Permanent Resident of Germany (Niederlassungserlaubnis)  
-* **Languages:** English (C2) \| Hindi (C2) \| Gujarati (Native) \| German (A2)
-* **LinkedIn:** [in.pratikom.com](https://in.pratikom.com)
-
----
-
-# Profile Summary
-
 **Technical Director / TPM / Lead Automotive Embedded Software Engineer with 15+ years’ experience** delivering automotive embedded-system software for global OEMs and Tier-1 suppliers. Proven record of leading production infotainment and digital-cockpit programs from architecture and feature development through integration, validation, and release. Hands-on with C, C++, Embedded Linux, RTOS, Yocto, ROS, CAN, Qt-QML, and AUTOSAR-based middleware.
 
 Led international automotive **R\&D and training programmes** across Germany, Portugal, and South Korea, training 140+ engineers and delivering 230+ embedded, SDV, ADAS, cybersecurity, and mobility projects.
